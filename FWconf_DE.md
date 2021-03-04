@@ -79,6 +79,9 @@ werden, um alle Interfaces des selben Typs zu bezeichnen (z.B. matcht
 `ppp+` auf `ppp0`, `ppp1` usw.), oder um Aliasnamen eines Interfaces zu
 umfassen (z.B. `eth0+` für `eth0`, `eth0:0`, `eth0:1` usw.).
 
+Eine Adresse kann mit dem "!" Zeichen negiert werden, z.B. "!192.168.1.0/24".
+In diesem Fall darf nur eine Adresse angegeben werden, nicht mehrere.
+
 ### Dienst-Definitionen
 
 Dienstdefinitionen haben die Form:
