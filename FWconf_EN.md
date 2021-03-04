@@ -66,13 +66,16 @@ Examples:
 The Group\_Name can be any string of letters, digits, and the underscore
 (\_) symbol. The first character must be a letter.
 
-Interface and Adress are valid interface definitions and address ranges
+Interface and address are valid interface definitions and address ranges
 as understood by the -i, -o, -s, and -d options of iptables.
 
 Note that the + character can be appended to an interface name to denote
 all interface of a specific type (e.g. ppp+ denotes ppp0, ppp1, etc.),
 or to denote alias interface (e.g. eth0+ denotes eth0, eth0:0, eth0:1,
 etc.).
+
+An address can be negated using the "!" symbol (e.g. "!192.168.1.0/24").
+In this case, only one address can be specified.
 
 ### Service definitions
 
