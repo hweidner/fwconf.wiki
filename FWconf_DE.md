@@ -223,8 +223,8 @@ eigenen Seite.
 TODOs
 -----
 
-FWconf ist weit davon entfernt, perfekt zu sein. Bereiche, in denen
-FWconf verbessert werden kann, beinhalten:
+FWconf ist weit davon entfernt, perfekt zu sein. Zu den Bereichen, in denen
+FWconf verbessert werden kann, gehören:
 
 -   Unterstützung für Quellportnummern. Obwohl sie für eine
     Firewallkonfiguration selten wichtig sind, gibt es dennoch manchmal
@@ -243,6 +243,7 @@ FWconf verbessert werden kann, beinhalten:
 -   Local-&gt;Local Regeln. Derzeit ist sämtlicher Traffic von und zur
     lokalen Maschine erlaubt.
 -   User-ID Matching für ausgehende Verbindungen.
+-   Angabe eines Ports im Ziel einer DNAT-Regel
 -   Auch wenn sie selten verwendet werden, sind in manchen Fällen
     zustandslose Regeln sinnvoll. FWconf arbeitet derzeit
     ausschließlich zustandsorientiert.
