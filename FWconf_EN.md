@@ -222,6 +222,7 @@ be improved.
 -   Some Local-to-Local rules. Currently, any traffic from and to the
     local machine is allowed.
 -   User ID matching for locally generated traffic.
+-   Port specification in the target of a DNAT rule
 -   Stateless firewall rules are sometimes desireable, although in
     general, the connection tracking of Netfilter does a very good job.
 -   The source code is almost undocumented and rather ugly. Some code
